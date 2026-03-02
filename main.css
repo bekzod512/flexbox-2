@@ -1,0 +1,156 @@
+.container{
+    border: 1px solid red;
+    margin: 0 auto;
+    max-width: 800px;
+    min-width: 400px;
+    padding: 10px;
+}
+.card-1{
+    border: 1px solid blue;
+    width: 99%;
+    height: 200px;
+    background: aqua;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+.card-2{
+    border: 1px solid red;
+    width: 49%;
+    height: 200px;
+    background: green;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+.card-4{
+    border: 1px solid green;
+    width: 32.5%;
+    height: 200px;
+    background: yellow;
+    display: inline-block;
+    margin-bottom: 5px;
+}  
+.card-7{
+    border: 1px solid black;
+    width: 24%;
+    height: 200px;
+    background: orange;
+    display: inline-block;
+    margin-bottom: 5px;
+} 
+.card-11{
+    border: 1px solid pink;
+    width: 49%;
+    height: 200px;
+    background: purple;
+    display: inline-block;
+}
+.card-12{
+    border: 1px solid pink;
+    width: 49%;
+    height: 200px;
+    background: purple;
+    display: inline-block;
+}
+.card-13
+{
+    border: 1px solid pink;
+    width: 32.5%;
+    height: 200px;
+    background: rgb(45, 0, 128);
+    display: inline-block;
+}
+.card-14
+{
+    border: 1px solid pink;
+    width: 32.5%;
+    height: 200px;
+    background: pink;
+    display: inline-block;
+}
+.card-15
+{
+    border: 1px solid pink;
+    width: 32.5%;
+    height: 200px;
+    background: rgb(0, 128, 128);
+    display: inline-block;
+}
+.card-16
+{
+    border: 1px solid pink;
+    width: 32.5%;
+    height: 200px;
+    background: rgb(128, 0, 128);
+    display: inline-block;
+}
+.card-17
+{
+    border: 1px solid pink;
+    width: 32.5%;
+    height: 200px;
+    background: rgb(128, 128, 0);
+    display: inline-block;
+}
+.card-18
+{
+    border: 1px solid pink;
+    width: 32.5%;
+    height: 200px;
+    background: rgb(128, 128, 128);
+    display: inline-block;
+}
+.card-19
+{
+    border: 1px solid pink;
+    width: 32.5%;
+    height: 200px;
+    background: rgb(0, 128, 0);
+    display: inline-block;
+}
+.card-20
+{
+    border: 1px solid pink;
+    width: 32.5%;
+    height: 200px;
+    background: rgb(128, 0, 0);
+    display: inline-block;
+}
+.card-21{
+    border: 1px solid pink;
+    width: 32.5%;
+    height: 200px;
+    background: rgb(0, 0, 128);
+    display: inline-block;
+}
+.card-22{
+    border: 1px solid pink;
+    width: 32.5%;
+    height: 200px;
+    background: rgb(128, 128, 255);
+    display: inline-block;
+}
+.card-23{
+    border: 1px solid pink;
+    width: 32.5%;
+    height: 200px;
+    background: rgb(255, 128, 128);
+    display: inline-block;
+}
+.card-24{
+    border: 1px solid pink;
+    width: 32.5%;
+    height: 200px;
+    background: rgb(128, 255, 128);
+    display: inline-block;
+}
+.card-25{
+    border: 1px solid pink;
+    width: 99%;
+    height: 200px;
+    background: rgb(255, 255, 128);
+    display: inline-block;
+}
+
+
+
+
